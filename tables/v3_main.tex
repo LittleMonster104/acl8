@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Setting & Encoder & 5-way F1 & 3-way F1 & Swap rate & seeds \\
+\midrule
+Beetle / UA & RoBERTa-base & 0.623$\pm$0.010 & 0.732 & 0.159 & 2 \\
+Beetle / UA & RoBERTa-large & 0.622$\pm$0.040 & 0.701 & 0.170 & 2 \\
+Beetle / UA & RoBERTa-large + MNLI & 0.666$\pm$0.017 & 0.775 & 0.135 & 2 \\
+\multicolumn{2}{@{}l}{Difference} & +0.043 & & & \\
+\midrule
+Beetle / UQ & RoBERTa-base & 0.610$\pm$0.006 & 0.602 & 0.224 & 2 \\
+Beetle / UQ & RoBERTa-large + MNLI & 0.606$\pm$0.003 & 0.637 & 0.192 & 2 \\
+\multicolumn{2}{@{}l}{Difference} & -0.004 & & & \\
+\bottomrule
+\end{tabular}
+\caption{Same supervision, schedule, and objective; only the encoder changes. \emph{large} is MNLI-pretrained.}
+\label{tab:main}
+\end{table}

@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Strategy & Control & 5-way F1 & Swap rate \\
+\midrule
+None (CE baseline) & --- & 0.623 & 0.159 \\
+Factorized auxiliary heads & Permuted aux labels & 0.609 & 0.161 \\
+Structured factor decoding & 4 factors $\to$ 5 labels & 0.574 & 0.177 \\
+External NLI features & Shuffled features & 0.629 & 0.175 \\
+\quad (same, shuffled control) & Same marginals & 0.627 & 0.182 \\
+Polarity specialist cascade & 5-way alone & 0.637 & 0.170 \\
+\bottomrule
+\end{tabular}
+\caption{Supervision-side strategies on Beetle/UA (two seeds; last row one seed).}
+\label{tab:attempts}
+\end{table}

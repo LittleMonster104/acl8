@@ -1,0 +1,9 @@
+# Optional training/inference dependencies, NOT a verified training lockfile.
+# Install an appropriate torch build for your CUDA/CPU/MPS platform separately.
+# Original training software versions were not fully captured in the supplied
+# artifacts. These ranges are compatibility suggestions, not verified provenance.
+-r requirements.txt
+torch>=2.5
+transformers>=4.45,<6
+huggingface_hub>=0.26
+safetensors>=0.4

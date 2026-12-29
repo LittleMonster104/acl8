@@ -1,0 +1,2908 @@
+{
+  "format_version": 1,
+  "note": "Numeric derivatives, not byte-identical originals. Group codes are local to each archive, not student IDs. Object arrays were omitted without unpickling.",
+  "archives": [
+    {
+      "source_path": "experiments/_cap_e1_f100_s0/preds.npz",
+      "source_sha256": "0622c5fe81d9fea653dcc4ae91ccfd9975ff2c24e843c8a174256bdf7b083e06",
+      "export_path": "frozen/experiments/_cap_e1_f100_s0/preds.npz",
+      "export_sha256": "84857152931094e2213d26029d2a1ae3b25c907b9e0004784fcd5cd3013509de",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/cap-beetle-uq-f050-s0/preds.npz",
+      "source_sha256": "3cda14bab0bccf653de94d14e835e7133e31ed51eb69f61882d8cbba55e69636",
+      "export_path": "frozen/experiments/cap-beetle-uq-f050-s0/preds.npz",
+      "export_sha256": "68d03b2c1f8c5e78eae08c9f863ab2d39fb5559983f7b1670fb9dd6c37936613",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/cap-beetle-uq-f050-s1/preds.npz",
+      "source_sha256": "a3fcc8da44478c1b3ebc630ee55a6943e212d0045d0b6b761efde5ebd316bc01",
+      "export_path": "frozen/experiments/cap-beetle-uq-f050-s1/preds.npz",
+      "export_sha256": "4a4a46ec66c6c36bd3fc093de83f2aa7b98c421094f50f37e86a492a1d9f8cc4",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/cap-beetle-uq-f050-s2/preds.npz",
+      "source_sha256": "7f863a0f189de402fe708dfa807a9a8f4e4280a470b47e35a313da83655400b2",
+      "export_path": "frozen/experiments/cap-beetle-uq-f050-s2/preds.npz",
+      "export_sha256": "2c1ffc52f2d5ac7621669922667c38c8b4e19a80bcdd164f9db1e4d43e73a0a9",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/cap-beetle-uq-f050-s3/preds.npz",
+      "source_sha256": "2d503772070fee9a967d7a90f256c238950bad0cf4a09ebaadbc39daca734db1",
+      "export_path": "frozen/experiments/cap-beetle-uq-f050-s3/preds.npz",
+      "export_sha256": "8f5ccf84fac54b6d843f9c6c64cb3f8705cb0f3cec3383129863f7974c7926c0",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/cap-beetle-uq-f050-s4/preds.npz",
+      "source_sha256": "7627b5add566d57775636192bc8121ff01e1c1510838347c5759de8f6e9c72a9",
+      "export_path": "frozen/experiments/cap-beetle-uq-f050-s4/preds.npz",
+      "export_sha256": "9d170a51634fab2b2502bf176aa87a95d7a48d26d03271daae5f92e15d63d3e4",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/cap-beetle-uq-f065-s0/preds.npz",
+      "source_sha256": "9a5b849b31f89349fba46d6173d747dfa66a374a9397ccb41fdb80922b8d5ae4",
+      "export_path": "frozen/experiments/cap-beetle-uq-f065-s0/preds.npz",
+      "export_sha256": "f9525e3ec1266f4bcefb645d232933cb15e38a1babe70b41a66ba169a141751d",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/cap-beetle-uq-f065-s1/preds.npz",
+      "source_sha256": "71a38fcfac9d78ba353e603151e323953f384f3f69a569eaebc901a100ce42b2",
+      "export_path": "frozen/experiments/cap-beetle-uq-f065-s1/preds.npz",
+      "export_sha256": "b557b2fe431da67e2e8d8770a6c858afc936509dd9154d2610b1813f69ac4026",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/cap-beetle-uq-f065-s2/preds.npz",
+      "source_sha256": "2c2d090fb495c9f3c8eacc5237eb36123709ba7e40f91cce532f9704e7885809",
+      "export_path": "frozen/experiments/cap-beetle-uq-f065-s2/preds.npz",
+      "export_sha256": "05f2ffacd70b005b267eb5862fc83ea171d62e522220d76400c570303a0b2465",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/cap-beetle-uq-f065-s3/preds.npz",
+      "source_sha256": "a3105d6abb8aa0ec2b430ab8cd44e64e8f143308551be063a521b2f324768517",
+      "export_path": "frozen/experiments/cap-beetle-uq-f065-s3/preds.npz",
+      "export_sha256": "6f1cf63ab4f62e5497bc61c5de003253bf1df082382a08df73ad85d8e4bf1abb",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/cap-beetle-uq-f065-s4/preds.npz",
+      "source_sha256": "0cabca0a56dcc567a2c8e7a6cfe3b5b7cde04803fae96cd7b35e7859d0e4ede4",
+      "export_path": "frozen/experiments/cap-beetle-uq-f065-s4/preds.npz",
+      "export_sha256": "aed6319ce848457aeb36cb3f3d925429b5f1b0383d8503d9b355a8d02056a6ea",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/llmcontrols-Qwen2.5-1.5B-Instruct-beetle-test_uq-permuted/preds.npz",
+      "source_sha256": "182b1beeb872797c8e08d35dc27949818f6197dc3d45a06f57dd444b39f26f01",
+      "export_path": "frozen/experiments/llmcontrols-Qwen2.5-1.5B-Instruct-beetle-test_uq-permuted/preds.npz",
+      "export_sha256": "bf5e1bb8b6c4d405898fd4e72fea23f33a4cea1f37ba6ec25e41794893d3604d",
+      "fields": [
+        "y_true",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/llmcontrols-Qwen2.5-7B-Instruct-beetle-test_uq-permuted/preds.npz",
+      "source_sha256": "c233687b0a9444cc63b0b12d522a1cc76bb0561e4d454227e49dac108c7a8b30",
+      "export_path": "frozen/experiments/llmcontrols-Qwen2.5-7B-Instruct-beetle-test_uq-permuted/preds.npz",
+      "export_sha256": "815dd561180ee7c5e052b8ec023a51184f78985773db248c4482cd91c255d990",
+      "fields": [
+        "y_true",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/llmprob-Qwen2.5-1.5B-Instruct-beetle-test_ua/preds.npz",
+      "source_sha256": "3b7c2d2293d8f0feedd6b1d8eb742da7f70f1eaf80fa14b21a66e999f8db5099",
+      "export_path": "frozen/experiments/llmprob-Qwen2.5-1.5B-Instruct-beetle-test_ua/preds.npz",
+      "export_sha256": "12fa8ac2dd56c7075fe3ea70e7588f3da87aae3fb5e247e894ce7c60a88dbfe6",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/llmprob-Qwen2.5-1.5B-Instruct-beetle-test_uq/preds.npz",
+      "source_sha256": "4a3b5117933e7449932745a34221abad7b6f928213b399838bc6e1af274a98fe",
+      "export_path": "frozen/experiments/llmprob-Qwen2.5-1.5B-Instruct-beetle-test_uq/preds.npz",
+      "export_sha256": "1f560c3a7bc4ce0c36fb5107edf472f0912f9319aa39d25b1d2ac4b62907fd63",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/llmprob-Qwen2.5-1.5B-Instruct-scientsbank-test_uq/preds.npz",
+      "source_sha256": "999d60c82c551c406e8469fe7d2d30a915288303a68dbd49c1c083a2b7918683",
+      "export_path": "frozen/experiments/llmprob-Qwen2.5-1.5B-Instruct-scientsbank-test_uq/preds.npz",
+      "export_sha256": "2044e69c8c12f44fc6ea0f43c874d1a3e2e1366c90b1b14525d12433b0530043",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/llmprob-Qwen2.5-7B-Instruct-beetle-test_ua-ce_lora-beetle-s0/preds.npz",
+      "source_sha256": "7440238814e7fbfe82efce75c97f42717e582ac40b0dae419fd59249ab56f909",
+      "export_path": "frozen/experiments/llmprob-Qwen2.5-7B-Instruct-beetle-test_ua-ce_lora-beetle-s0/preds.npz",
+      "export_sha256": "652684b3f57d242f0a8e01c813a12bcdef32c176c8905cbc020a83f179bde342",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/llmprob-Qwen2.5-7B-Instruct-beetle-test_ua/preds.npz",
+      "source_sha256": "a6e1b71522ace827c3fe856277f48d18b1a8677caf530d47ccd3232f935cf2b6",
+      "export_path": "frozen/experiments/llmprob-Qwen2.5-7B-Instruct-beetle-test_ua/preds.npz",
+      "export_sha256": "58def716fef996c6e789c229e6e7268f331043e1ad91003efa9d3978fcf662b3",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/llmprob-Qwen2.5-7B-Instruct-beetle-test_uq-ce_lora-beetle-s0/preds.npz",
+      "source_sha256": "a5de64dcf1970187fc4d32c6aaab579a2638c72a6602f2e3b03f7b5f72b00d35",
+      "export_path": "frozen/experiments/llmprob-Qwen2.5-7B-Instruct-beetle-test_uq-ce_lora-beetle-s0/preds.npz",
+      "export_sha256": "bbb5f2c96801265e99b75819d8e1ab511652bf8f60b3b55bc3e1c1320996b6e2",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/llmprob-Qwen2.5-7B-Instruct-beetle-test_uq/preds.npz",
+      "source_sha256": "114bf29dd74f579335ac106d3533dfea701fb546862135da834ea3a4d200b2b6",
+      "export_path": "frozen/experiments/llmprob-Qwen2.5-7B-Instruct-beetle-test_uq/preds.npz",
+      "export_sha256": "aaae8df9407ee749342be99b4175b2d269f4aa251bce06050da9b417ed9a9125",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/llmprob-Qwen2.5-7B-Instruct-scientsbank-test_uq/preds.npz",
+      "source_sha256": "c90eedb544889513dce7e61214e20300a2365f96554d13c3fae8f432bd189b22",
+      "export_path": "frozen/experiments/llmprob-Qwen2.5-7B-Instruct-scientsbank-test_uq/preds.npz",
+      "export_sha256": "cb7362a0396fbfafeb7f8a45288bb223e5a70455076c596989a2807fc44e3796",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/mnli_genre/probs.npz",
+      "source_sha256": "37ae231d73271d2a166a2e531f68136f58a805e05eaf23d1af92019df615ddce",
+      "export_path": "frozen/experiments/mnli_genre/probs.npz",
+      "export_sha256": "8bee170442223ccd7b89c90505947e212777bec9f969f03241509d68627856d7",
+      "fields": [
+        "Pm",
+        "Ym",
+        "Qm",
+        "Px",
+        "Yx"
+      ],
+      "recoded_groups": [
+        "Qm"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/mnli_llm-Qwen2.5-1.5B-Instruct/preds.npz",
+      "source_sha256": "f685b55e369dced388716e9194a53edc2c094e9bc2018b89cc99c64cb6703e4d",
+      "export_path": "frozen/experiments/mnli_llm-Qwen2.5-1.5B-Instruct/preds.npz",
+      "export_sha256": "671c951d3867cbdb025d18d19b1cf62d40c7bc7767d6dbcfa1fd5c65cca91eda",
+      "fields": [
+        "y_true",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/mnli_llm-Qwen2.5-7B-Instruct/preds.npz",
+      "source_sha256": "5818289641331dde26e1c0a5c78dfeb9df980e05d7de618ef59aeb8f81d20696",
+      "export_path": "frozen/experiments/mnli_llm-Qwen2.5-7B-Instruct/preds.npz",
+      "export_sha256": "ffacc81e1b1d6f5192444edaeef4036c0238e2800e71e0906fddf9230874377b",
+      "fields": [
+        "y_true",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/mohler_cv/aggregated_1p5B_s0/preds.npz",
+      "source_sha256": "d20c9663a9f85fda3da30e66a2581d9c45456af3b4d0bed782089559c02609b5",
+      "export_path": "frozen/experiments/mohler_cv/aggregated_1p5B_s0/preds.npz",
+      "export_sha256": "9c1978a92e77903958495c2befc19ae04d9bbac57e748a2f1668c0d33e3f2886",
+      "fields": [
+        "prob",
+        "y_true",
+        "question"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/mohler_cv/aggregated_7B_s0/preds.npz",
+      "source_sha256": "4e56b2e2c11b96985b34057a2cd71279a440ccf3e0e9e45f00d88e6998a6bd13",
+      "export_path": "frozen/experiments/mohler_cv/aggregated_7B_s0/preds.npz",
+      "export_sha256": "95bd9d5ee66a19f84f70a0f8a46c2c0c81da63dff01fc393e603fb9d9ad91472",
+      "fields": [
+        "prob",
+        "y_true",
+        "question"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/mohler_cv/aggregated_RoB-base_s0/preds.npz",
+      "source_sha256": "d485043db7c45966aa674c93bb5839cfd3c59c1b10ffa9faab653b5625d0c242",
+      "export_path": "frozen/experiments/mohler_cv/aggregated_RoB-base_s0/preds.npz",
+      "export_sha256": "f6dc83944a8f384ab08708964a01bc4abc20f671e9d3a5b0f932002fa3d65aed",
+      "fields": [
+        "prob",
+        "y_true",
+        "question"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/mohler_cv/aggregated_RoB-base_s1/preds.npz",
+      "source_sha256": "bfb4dd24e2686ec0799bb3dbadf5ef70af5b3daf719279f680683a21d64c0d5b",
+      "export_path": "frozen/experiments/mohler_cv/aggregated_RoB-base_s1/preds.npz",
+      "export_sha256": "67c60230631b73dab903ba86215ccd1ae4123945904ed66641323dfbe8109212",
+      "fields": [
+        "prob",
+        "y_true",
+        "question"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/mohler_cv/aggregated_RoB-base_s2/preds.npz",
+      "source_sha256": "c48893f322eee4dce8dfca083969906734a56264deb71358cc1af3fd62e224c8",
+      "export_path": "frozen/experiments/mohler_cv/aggregated_RoB-base_s2/preds.npz",
+      "export_sha256": "c310ad65bb324f3b0b962089f1d817d8def068541a6d6e7df58cb4d1339f7518",
+      "fields": [
+        "prob",
+        "y_true",
+        "question"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/mohler_cv/aggregated_RoB-base_s3/preds.npz",
+      "source_sha256": "89391a0abddec8ab015a23854113b12713b8d42dd4938a7036c21d3167098b06",
+      "export_path": "frozen/experiments/mohler_cv/aggregated_RoB-base_s3/preds.npz",
+      "export_sha256": "0f682196f32b47c36cb17d99faeba4a682e5326f8c2fb5285680be51f40c7e83",
+      "fields": [
+        "prob",
+        "y_true",
+        "question"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/mohler_cv/aggregated_RoB-base_s4/preds.npz",
+      "source_sha256": "9302e7cc5197b7a12c8654d23b8b8ef08bf8cfa99cbd654062fd1f69c717fbb8",
+      "export_path": "frozen/experiments/mohler_cv/aggregated_RoB-base_s4/preds.npz",
+      "export_sha256": "09e4089afe14f8e2cf283d92d82dd92597a8fec30eec4672d89f1fefb8c31fd7",
+      "fields": [
+        "prob",
+        "y_true",
+        "question"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold0_s0/preds.npz",
+      "source_sha256": "39804c7e4446fd4be8cb4bdba14972c72b3a2661258df6fdd345199260f27b61",
+      "export_path": "frozen/experiments/mohler_cv/fold0_s0/preds.npz",
+      "export_sha256": "36812233fc21ce889dc07ad65892b38b6d1b6de41fc86c508245d998c756bc53",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold0_s1/preds.npz",
+      "source_sha256": "7fa297dbe103101439a1d38e7c539021438f9341ad5cc72b78558f809fff1de4",
+      "export_path": "frozen/experiments/mohler_cv/fold0_s1/preds.npz",
+      "export_sha256": "3bc101d8d016b795ab92be95f504726b3a0200d6d3cfc25c2b8f91eb63fffe58",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold0_s2/preds.npz",
+      "source_sha256": "83c3647e8218aabeebf676a8415de725d19b59b72ec62f51bfd8b51d91a02fa8",
+      "export_path": "frozen/experiments/mohler_cv/fold0_s2/preds.npz",
+      "export_sha256": "959100defb2e812b6585783331b1e0c9ce055f36c5683ba4780ac92a06ade74a",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold0_s3/preds.npz",
+      "source_sha256": "4ec82bd1080efcba7ec11b9e9f2724287b6999281a7ae98b132a59ebe4979e45",
+      "export_path": "frozen/experiments/mohler_cv/fold0_s3/preds.npz",
+      "export_sha256": "5156dd5b52172e253083ea5ee2a6f9c380ff9a695e116a6cd9f22bd72d2ae070",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold0_s4/preds.npz",
+      "source_sha256": "9c6f3245787673933c2ecbe3eab51d531a44aa6ef37491c72da116b9e351fc7d",
+      "export_path": "frozen/experiments/mohler_cv/fold0_s4/preds.npz",
+      "export_sha256": "4cfe6a8d36709a90c79e4ff8cb274212140687e63ca81f9079ffa492d9cd92ab",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold1_s0/preds.npz",
+      "source_sha256": "dd65d6a3336229efb8de0de46952c87daa92b5eb2183d2b71a6ab0ecd529cd3c",
+      "export_path": "frozen/experiments/mohler_cv/fold1_s0/preds.npz",
+      "export_sha256": "99e0050a49f75cd4baaaa845bc37895db0e6c9f71cbb31227cf845ec6fe11df2",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold1_s1/preds.npz",
+      "source_sha256": "2417e6feac280560842f4c0350166afbd20d1e72194a55235d033233c9bf4fe3",
+      "export_path": "frozen/experiments/mohler_cv/fold1_s1/preds.npz",
+      "export_sha256": "9e918bd3fe08b51628d82e8303a51e8921dece25044e2830d8a39050a2972d7f",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold1_s2/preds.npz",
+      "source_sha256": "d72f75ab388abc39896e19cf66c4d03291c5b7938631b8355542dda8a6636e4c",
+      "export_path": "frozen/experiments/mohler_cv/fold1_s2/preds.npz",
+      "export_sha256": "b74356f0eb2abe2da3a9a665c99aad39012bf1a96cbd25ca20a19f51081e91d7",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold1_s3/preds.npz",
+      "source_sha256": "360456241ab462c6fdaf81c6160fbbaf2bf731be8411b6051519d8b57cc19250",
+      "export_path": "frozen/experiments/mohler_cv/fold1_s3/preds.npz",
+      "export_sha256": "0e18041b00442d947867eb1fde21da8463ba979f36edc834a040a7ae465c793e",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold1_s4/preds.npz",
+      "source_sha256": "92bfb8b0b95b4a809bd3206bab30a83bce1c627692c48248f56198df041f7b02",
+      "export_path": "frozen/experiments/mohler_cv/fold1_s4/preds.npz",
+      "export_sha256": "42c40158d838be1d0f91afe3e604229ac03378a77af052517f63aeac949d9ed9",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold2_s0/preds.npz",
+      "source_sha256": "a43bd94f9ff85e2d09c5263202daa05621345cedf49d471c61393b2f95b55c9f",
+      "export_path": "frozen/experiments/mohler_cv/fold2_s0/preds.npz",
+      "export_sha256": "e9db62cb39d628196998ffed5a1d13f471032c6b6bae33e8e57e3daf3356000b",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold2_s1/preds.npz",
+      "source_sha256": "297e7fdb886eb439484039e94df83bbc61b0cbedd9cad1029705cca24cc490ae",
+      "export_path": "frozen/experiments/mohler_cv/fold2_s1/preds.npz",
+      "export_sha256": "a84bb8b5a674d814f4518836aff28f233be2efbe0a3c8d93bef85e4ef60f7be5",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold2_s2/preds.npz",
+      "source_sha256": "828eb56bab35944a6235d3067600f82e0594090a5b19e4e3cc1de3bfad42fd9c",
+      "export_path": "frozen/experiments/mohler_cv/fold2_s2/preds.npz",
+      "export_sha256": "7ab459dc158c034c1cc6fd2d45fc1de5e95ccca7e4594f2025a02bc163cfdece",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold2_s3/preds.npz",
+      "source_sha256": "47ef32868ebfe80c43a0689637200ba3df119b0e17568659abd4210cbd04bb25",
+      "export_path": "frozen/experiments/mohler_cv/fold2_s3/preds.npz",
+      "export_sha256": "f0c7de05ffa5c73da6162fcb0b86dcae2ec74b5c169566addf1844a186662288",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold2_s4/preds.npz",
+      "source_sha256": "4a9cb10a138dd4d29fe5c2ebb6949a429b3c8a35be22ce57da96cda4826e666b",
+      "export_path": "frozen/experiments/mohler_cv/fold2_s4/preds.npz",
+      "export_sha256": "18aaa10df9dfa4a5826d8753ddeaefd65478cbee8289b6bb7d31b8758457298f",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold3_s0/preds.npz",
+      "source_sha256": "c7bc467494400eb10595b719bf09b3e91e312f1f090c5c1e3e62831ed3933ba5",
+      "export_path": "frozen/experiments/mohler_cv/fold3_s0/preds.npz",
+      "export_sha256": "bec0668d3a1b8c0b64f527fd30e636d9fc941e4e2157b6953d07cc9ddfbfa4b8",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold3_s1/preds.npz",
+      "source_sha256": "b61b14e84a33950fa4c7513b845ed7b358a1ff2ea1986352e6cf3e59bc3864f8",
+      "export_path": "frozen/experiments/mohler_cv/fold3_s1/preds.npz",
+      "export_sha256": "83606de9d6d3d4f52ca5ab9cc5b5693107da6efd6d4a187650392962d27f4ce1",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold3_s2/preds.npz",
+      "source_sha256": "e9fc161e5f6297c6b80f72cc3c1c7ce31530e3f447b8b195ec25774da0fe7103",
+      "export_path": "frozen/experiments/mohler_cv/fold3_s2/preds.npz",
+      "export_sha256": "caece543e3f40517cb5ee4319e5bad9c956cf7c301a65ece9cd4c4f0ff6224ea",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold3_s3/preds.npz",
+      "source_sha256": "cf44b2d9fd40a92d69b6385bd1391bf83c0a4eca09a4e5764a29c05ea45d5461",
+      "export_path": "frozen/experiments/mohler_cv/fold3_s3/preds.npz",
+      "export_sha256": "18cd7c9999c2183081e11be06bdc871e2cb12d9570f4139323d7dbcdeb985e3d",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold3_s4/preds.npz",
+      "source_sha256": "871ebe2121a1dc2e39e668bab282e53026166b261e274ad6d04146e90a7c35c7",
+      "export_path": "frozen/experiments/mohler_cv/fold3_s4/preds.npz",
+      "export_sha256": "1dc20bdb3831579b6879cae2be939cacb6303f4f5d9047dfda58d1b25dafad1c",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold4_s0/preds.npz",
+      "source_sha256": "114e48628e40b19a831faa06970e2510f496e721713172e5973c97bde489210b",
+      "export_path": "frozen/experiments/mohler_cv/fold4_s0/preds.npz",
+      "export_sha256": "cb83d97a02df277409788d4441db6b54afb02d19e4586a331c1e6df59b751815",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold4_s1/preds.npz",
+      "source_sha256": "894269963bc26d6f2fb86f9bac464fcc0633e2134b62a7f859f3e2c557d20f6e",
+      "export_path": "frozen/experiments/mohler_cv/fold4_s1/preds.npz",
+      "export_sha256": "f32d9440bc3f2cb35e537d1d6a3a0b71930b4c2c2629dca4f66af00d242776d0",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold4_s2/preds.npz",
+      "source_sha256": "31e72028dc4b3bfa9fecad9b879d654a2ae2ac169d81fe709ceafbe4c1efdee1",
+      "export_path": "frozen/experiments/mohler_cv/fold4_s2/preds.npz",
+      "export_sha256": "a432d285149a60387cfb1ec61997e4dea0283f31e7743e3568b3664e70196002",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold4_s3/preds.npz",
+      "source_sha256": "8552d6f56a18b2b8c143b48e8a2c48f25f70e47104dac29672c39be6f52df6f1",
+      "export_path": "frozen/experiments/mohler_cv/fold4_s3/preds.npz",
+      "export_sha256": "e1664ba355c06249b6d10c118328f8a91c2fd2d759d55612e617dc6709ecc58a",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/fold4_s4/preds.npz",
+      "source_sha256": "4a8aa5f34b1481a493c766a063ef649bfc0870af618ed818b85d35089f0512ff",
+      "export_path": "frozen/experiments/mohler_cv/fold4_s4/preds.npz",
+      "export_sha256": "814737ff5c4918cab468ce6a4707c6777151241612a525e667a28fecc63c2784",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/llm_1.5B_fold0/preds.npz",
+      "source_sha256": "cc7d82ea6e788e3cdb42f950712745ca0e1b64e4834fa418afbb277b31af6f9a",
+      "export_path": "frozen/experiments/mohler_cv/llm_1.5B_fold0/preds.npz",
+      "export_sha256": "ed9a3e409347c14f7190bad0922ec3e5f538989f31f636d517b3fba2a1f30421",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/llm_1.5B_fold1/preds.npz",
+      "source_sha256": "155d7511f97455eb79cedc1fd4fa5950a18af43170d3b1c05c8c34bd6e29f0b1",
+      "export_path": "frozen/experiments/mohler_cv/llm_1.5B_fold1/preds.npz",
+      "export_sha256": "481d45942d7febd1097a6eeb184963e3501a1af24978695350eef8800e7d32a9",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/llm_1.5B_fold2/preds.npz",
+      "source_sha256": "e5ef35b1b41a4b5214f74cf843d05051d933b24607aa3770f5c30c884fc2bbb9",
+      "export_path": "frozen/experiments/mohler_cv/llm_1.5B_fold2/preds.npz",
+      "export_sha256": "b63bbca6bf48ab0d8ee9f97b79f58a7a4b3b987d0320889f41eb201642868924",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/llm_1.5B_fold3/preds.npz",
+      "source_sha256": "9315f53603715c6edb772af7cfa9295728f4d7dba841e8a300bedfbc4639e61f",
+      "export_path": "frozen/experiments/mohler_cv/llm_1.5B_fold3/preds.npz",
+      "export_sha256": "92d1fae5f2fe173d85df2bf2ecce737d61049b1ebf37d6da7c52029241c1c429",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/llm_1.5B_fold4/preds.npz",
+      "source_sha256": "3ec70fdd84230f938f03cc58052bf0bd542e52a0fe078033155c0919f1f2a706",
+      "export_path": "frozen/experiments/mohler_cv/llm_1.5B_fold4/preds.npz",
+      "export_sha256": "d89e0abc8cab45a990012a393da67beed1940c35bee96fbf54eafeeeb81060fe",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/llm_7B_fold0/preds.npz",
+      "source_sha256": "2faba5c2ccc84ff69726a7ee9758a80be6da18162f13739a53ed880426a97196",
+      "export_path": "frozen/experiments/mohler_cv/llm_7B_fold0/preds.npz",
+      "export_sha256": "e1315f92277997de119f7c9b824b1031223e51c7b3c9bd565c8bb696827acd66",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/llm_7B_fold1/preds.npz",
+      "source_sha256": "6ed8026085f03b42c0660caf736f25046ae907d3bde02730420eb27100d8442b",
+      "export_path": "frozen/experiments/mohler_cv/llm_7B_fold1/preds.npz",
+      "export_sha256": "56a2e0f6e9a7dd3b7349263e3e4db1f329b07b58379583107cdfd21de02c49c4",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/llm_7B_fold2/preds.npz",
+      "source_sha256": "f9ad9fcc034d0188c1a3879d7402abe44a824d91e4328ab3db4b9b9ed5133125",
+      "export_path": "frozen/experiments/mohler_cv/llm_7B_fold2/preds.npz",
+      "export_sha256": "858886034d2150abd56b5f443dc34b703ef41a6759e571b3f611dc7f5a088f34",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/llm_7B_fold3/preds.npz",
+      "source_sha256": "1c6596a01d1856cdbe77437bad6b724ae63b92b318e2896b9f93f96f1267be5f",
+      "export_path": "frozen/experiments/mohler_cv/llm_7B_fold3/preds.npz",
+      "export_sha256": "6109299bbeb73801caaf41befbc0a73ae6463a88ac94a45789b225963fc57000",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/mohler_cv/llm_7B_fold4/preds.npz",
+      "source_sha256": "a3acf68b23870d20803cf2da1638ffa78db1f7d91d5c9b85a4c31929f0bf1bdf",
+      "export_path": "frozen/experiments/mohler_cv/llm_7B_fold4/preds.npz",
+      "export_sha256": "7d1365d9c4b7ab55e6e75826338b9ee640233666ad7d75c9b1e95cb338a1d37a",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_id",
+          "reason": "object/pickled array; never loaded"
+        },
+        {
+          "field": "dev_question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/prompt-Qwen2.5-1.5B-Instruct-beetle-test_uq-p0/preds.npz",
+      "source_sha256": "60dad29029119dfe72f41e93b51de714dd403dc71e43b50d8ff9951cbd3fd25b",
+      "export_path": "frozen/experiments/prompt-Qwen2.5-1.5B-Instruct-beetle-test_uq-p0/preds.npz",
+      "export_sha256": "1207ae61b4c5fb1934b2413c0cf6388d94213dd37be5f4a847b30ced6cb42c7e",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/prompt-Qwen2.5-1.5B-Instruct-beetle-test_uq-p1/preds.npz",
+      "source_sha256": "efae698c1ceff7b50c3940508c9f71d12b5e17088b21ef0e96c52f496729eac2",
+      "export_path": "frozen/experiments/prompt-Qwen2.5-1.5B-Instruct-beetle-test_uq-p1/preds.npz",
+      "export_sha256": "5e80f92a4a60eab6df86ecd6982f8f66fdbfb3c69d03276dcf04709dadbd0251",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/prompt-Qwen2.5-1.5B-Instruct-beetle-test_uq-p2/preds.npz",
+      "source_sha256": "fdb4997e08cf59d2852c200ba2a6ebcc46d743ee1393aa82820c74c2a99cec86",
+      "export_path": "frozen/experiments/prompt-Qwen2.5-1.5B-Instruct-beetle-test_uq-p2/preds.npz",
+      "export_sha256": "625b42ee3d8f756f7e285930e6d97f96a31e32ab993ccec9d08d35ce205e7e97",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/prompt-Qwen2.5-1.5B-Instruct-scientsbank-test_ud-p0/preds.npz",
+      "source_sha256": "8931ff3bad335baa02df440b10057dec78a65407af6908fca399c5f793a92b0b",
+      "export_path": "frozen/experiments/prompt-Qwen2.5-1.5B-Instruct-scientsbank-test_ud-p0/preds.npz",
+      "export_sha256": "6ee80ab238113bbf7d7eb9d10e5a2dc935d564cc0208f268bc18fae5b35ae7a0",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/prompt-Qwen2.5-1.5B-Instruct-scientsbank-test_ud-p1/preds.npz",
+      "source_sha256": "c21d21197934d02e7f2c329be20758eb50de18867c56b282f1d5e48494aa5937",
+      "export_path": "frozen/experiments/prompt-Qwen2.5-1.5B-Instruct-scientsbank-test_ud-p1/preds.npz",
+      "export_sha256": "fd68134efe95ed7b6bc3ebaa47b7ed9b1c8122f8e6c482598983ec375f86e615",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/prompt-Qwen2.5-1.5B-Instruct-scientsbank-test_ud-p2/preds.npz",
+      "source_sha256": "b9d14bd9b5d25f6c8bbf45bd9ac3ff93ba57a75552e8cc6d52e7b934a47be574",
+      "export_path": "frozen/experiments/prompt-Qwen2.5-1.5B-Instruct-scientsbank-test_ud-p2/preds.npz",
+      "export_sha256": "23963a3572019117f34569ef286b3fbb37b5b07f4dd1f1564732ac0da344cb40",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/prompt-Qwen2.5-7B-Instruct-beetle-test_uq-p0/preds.npz",
+      "source_sha256": "0ddc4fb3dcc197a8dd1f0d0ae50f69a4e369a6de4f1f7545284c8ecca5f05e73",
+      "export_path": "frozen/experiments/prompt-Qwen2.5-7B-Instruct-beetle-test_uq-p0/preds.npz",
+      "export_sha256": "afd6f53255ea01a20f8158cb142c914e0ccb4ac306bd133d944bb6c454aeadd9",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/prompt-Qwen2.5-7B-Instruct-beetle-test_uq-p1/preds.npz",
+      "source_sha256": "ae5f081d7be6ef499246f7809caab8f6fc14399c965ebfc7a862c557bd1167b9",
+      "export_path": "frozen/experiments/prompt-Qwen2.5-7B-Instruct-beetle-test_uq-p1/preds.npz",
+      "export_sha256": "621e602538bb260beab4bdd8cc2faf46a7de8ecdbb183547cd38b69871b8776f",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/prompt-Qwen2.5-7B-Instruct-beetle-test_uq-p2/preds.npz",
+      "source_sha256": "07423599cd9a6caefa357960ebdb77ccff882e9df8f3342665065154a691272e",
+      "export_path": "frozen/experiments/prompt-Qwen2.5-7B-Instruct-beetle-test_uq-p2/preds.npz",
+      "export_sha256": "bb9e44320f5669314839ab171ba5ba590c79e20a091a67feb6ce255f3a34605d",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/prompt-Qwen2.5-7B-Instruct-scientsbank-test_ud-p0/preds.npz",
+      "source_sha256": "2dcc4bf42777a01c5b7497eeddc6abbe21439afe0f9727cc12d8f20de7ea20c8",
+      "export_path": "frozen/experiments/prompt-Qwen2.5-7B-Instruct-scientsbank-test_ud-p0/preds.npz",
+      "export_sha256": "c72cfa95556918049e9282182fb0b79b02648185f30c56c7af9527eafcef6873",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/prompt-Qwen2.5-7B-Instruct-scientsbank-test_ud-p1/preds.npz",
+      "source_sha256": "15d1d88bad2ce8a6c432623b416364e970c80246307863934381cc050c972ee9",
+      "export_path": "frozen/experiments/prompt-Qwen2.5-7B-Instruct-scientsbank-test_ud-p1/preds.npz",
+      "export_sha256": "193960887c57b44fc817bad82082d88fdfa455af38aa592cdf3fa2f8c4236096",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/prompt-Qwen2.5-7B-Instruct-scientsbank-test_ud-p2/preds.npz",
+      "source_sha256": "f7fbd21fd15eff713e8006c4e86e7bd6b8243096c462578ff3cb0a804f20d2ac",
+      "export_path": "frozen/experiments/prompt-Qwen2.5-7B-Instruct-scientsbank-test_ud-p2/preds.npz",
+      "export_sha256": "91195f03c341c21eafd3cfb530cb8a3cb9b860527e1d6475e0f47725a8915589",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [],
+      "dropped": [
+        {
+          "field": "question",
+          "reason": "object/pickled array; never loaded"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/scientsbank_ud_llm-Qwen2.5-1.5B-Instruct/preds.npz",
+      "source_sha256": "409c873ead395684330477a2e24d959628ef18bb654467be06852afde35ce4a0",
+      "export_path": "frozen/experiments/scientsbank_ud_llm-Qwen2.5-1.5B-Instruct/preds.npz",
+      "export_sha256": "0b7c1cd280926612b430cfb1a15469e9a4243d8ca85a6b0e47e8175713811b63",
+      "fields": [
+        "y_true",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/scientsbank_ud_llm-Qwen2.5-7B-Instruct/preds.npz",
+      "source_sha256": "9e67e1d073c2f02dcd76f28efd730c5641e6ee4b13846316b9de2891bb2ac82c",
+      "export_path": "frozen/experiments/scientsbank_ud_llm-Qwen2.5-7B-Instruct/preds.npz",
+      "export_sha256": "4531a0d7dc91c39779e87ee02e9be24878f0790015d79018030d393f41560a1d",
+      "fields": [
+        "y_true",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-base-s0-strict/preds.npz",
+      "source_sha256": "c9d0aad3dfd1f902ffe7dcf69e4c548a269affc30016330a6fd54341b845474f",
+      "export_path": "frozen/experiments/v4-beetle-ua-base-s0-strict/preds.npz",
+      "export_sha256": "f760ed82819d6f4e1fba569f7a28d67bdb3bb34a185e6db105f551796c880063",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-base-s0/preds.npz",
+      "source_sha256": "b041cb76dd61ff490191ba1fcbf66a2effbc119560c8540398760a97cf5a6f01",
+      "export_path": "frozen/experiments/v4-beetle-ua-base-s0/preds.npz",
+      "export_sha256": "c0d5af8318a3c00f214aef40e377f505458a27446754933ec4659c9a14585331",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-base-s1-strict/preds.npz",
+      "source_sha256": "51bbc44177011caa7728e88c9d04c81f5e5e6f2290def0fa56c164544a6fa0ae",
+      "export_path": "frozen/experiments/v4-beetle-ua-base-s1-strict/preds.npz",
+      "export_sha256": "87f2b2ef661a53c6bf3ea3443842682e6b87c2a30a7aa5145a686ca0f2063e18",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-base-s1/preds.npz",
+      "source_sha256": "b5def4580dc5521cdb1b872be1265e18e79e3604066c450284768f825faac515",
+      "export_path": "frozen/experiments/v4-beetle-ua-base-s1/preds.npz",
+      "export_sha256": "017ae61c9973522fa0c832c3ed6cf23f230d9b4857371fd0de72c6825384a095",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-base-s2-strict/preds.npz",
+      "source_sha256": "28a3209ad90b43f71e05800cc0bba2d34169f4353df0d54805d572b2154180a1",
+      "export_path": "frozen/experiments/v4-beetle-ua-base-s2-strict/preds.npz",
+      "export_sha256": "355112bb128dc0ced065437d11cb5fe1c109cf899321ce84bd2e5b73d8b68f36",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-base-s2/preds.npz",
+      "source_sha256": "6df79fd5d54733c65a97f44cd84a92dfe86d783c3d2a450e74e9bfb39eb78668",
+      "export_path": "frozen/experiments/v4-beetle-ua-base-s2/preds.npz",
+      "export_sha256": "47c97e72aad487d3979992330c01ce7bb0e24945e1da917b5718345c84cab220",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-base-s3-strict/preds.npz",
+      "source_sha256": "492288fc8a4760520c9bc51b0625767617058bc7f47b9f6198f8157bf27b4803",
+      "export_path": "frozen/experiments/v4-beetle-ua-base-s3-strict/preds.npz",
+      "export_sha256": "73085a6506991dfb9129c23fbad54e23548d5b31c6a66c580641a210e03d26c0",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-base-s3/preds.npz",
+      "source_sha256": "8074d6d19f849cb31dda6aeb9621a29b2050e8a1d342eb3ecb40410644e5814b",
+      "export_path": "frozen/experiments/v4-beetle-ua-base-s3/preds.npz",
+      "export_sha256": "32e3c6f874859e18d44a8df279c5870692608218012e7e87650180d7038cccd9",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-base-s4-strict/preds.npz",
+      "source_sha256": "eac0190468f67e80ff26481b0d63dc8962d8e30e7aa5614481790398eb685097",
+      "export_path": "frozen/experiments/v4-beetle-ua-base-s4-strict/preds.npz",
+      "export_sha256": "67b3bff4caa463020cc12e4fc61d44f117039634803ee15445c11ee1ff352fb5",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-base-s4/preds.npz",
+      "source_sha256": "8bfbd3eb214f88e3dff2c8e62504cf220d1c632210e6b953975fa122a648fba4",
+      "export_path": "frozen/experiments/v4-beetle-ua-base-s4/preds.npz",
+      "export_sha256": "e7cf7e6cb7415bd7bc49326e34fd6a9a109c99894c037dad1c21f1080a5df4a3",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-large-mnli-s0/preds.npz",
+      "source_sha256": "92b2e50f82d78734c14c165518b4b8133239c3ca2dc0ba9cad7c512b300f0419",
+      "export_path": "frozen/experiments/v4-beetle-ua-large-mnli-s0/preds.npz",
+      "export_sha256": "d13f67b9635ff5b333abc3a400ef6937df76723bd3ec3de577b0096faef8d7f6",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-large-mnli-s1/preds.npz",
+      "source_sha256": "e7f76af41cabc40fbe30a289f6f794dfbc363841f60cfd8ac5bc529cc3e99e1f",
+      "export_path": "frozen/experiments/v4-beetle-ua-large-mnli-s1/preds.npz",
+      "export_sha256": "b8e415f9fbca29de7d8dca14f4c4b22c9591088b48e6644715892d6b97bb73b5",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-large-mnli-s2/preds.npz",
+      "source_sha256": "a7e9fe6c16a7aec9b3d60a93a0b1d258e1a31042f34a56ce01b44b9073c46cbb",
+      "export_path": "frozen/experiments/v4-beetle-ua-large-mnli-s2/preds.npz",
+      "export_sha256": "ff0f7506056cf6797f5b81668cf5592cb0a2d48631ef5be000a54fea29eb0c80",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-large-mnli-s3/preds.npz",
+      "source_sha256": "56f1aaab14522dc7ad0a90b76748398b67a2eb18483a440646b5ef8efa3f405b",
+      "export_path": "frozen/experiments/v4-beetle-ua-large-mnli-s3/preds.npz",
+      "export_sha256": "5e3e9f4dd638a4f502a56ffbd5a602a07afec70ef102c34f5bd4196f80892b28",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-ua-large-mnli-s4/preds.npz",
+      "source_sha256": "dd7a3ab82d1993d2d068e4a8ed674fb34b71b41c6a3fb2160ad131e76c9e58d3",
+      "export_path": "frozen/experiments/v4-beetle-ua-large-mnli-s4/preds.npz",
+      "export_sha256": "f5f98622da294547ed16139bf5812d415199dd82ce5873302c7db593b71e124b",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-base-s0-strict/preds.npz",
+      "source_sha256": "fadb2fa15f3add3bb5136c715fefe6a17648e73a18e077a1e177a78954aa4e91",
+      "export_path": "frozen/experiments/v4-beetle-uq-base-s0-strict/preds.npz",
+      "export_sha256": "0958ec908de78898c66ee5ba5f146ee45ca9c6d8b9a56e43c47b52835220b9a3",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-base-s0/preds.npz",
+      "source_sha256": "6186376157de8209baf3ebb15f9fa27cef95f384d99588c48ff8b78e2daf81e5",
+      "export_path": "frozen/experiments/v4-beetle-uq-base-s0/preds.npz",
+      "export_sha256": "e7fd9d69e11f4f5caecc1dd13b6d58b6761fe2968ed90b18cfc032e2cb731f9f",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-base-s1-strict/preds.npz",
+      "source_sha256": "8fe3da2fffb32f3321c5d15ce590c57c56e9545493ac6f7a2c8b14c47660b4ea",
+      "export_path": "frozen/experiments/v4-beetle-uq-base-s1-strict/preds.npz",
+      "export_sha256": "e5decbf7d35e30c9587c04b4a5412f9ced9606a3335444eb2381673e94b3eab0",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-base-s1/preds.npz",
+      "source_sha256": "aa2ba8bd957f30fb3d2377e747e2bec0b6da774e29f297c0005ec3f30ff9fd7f",
+      "export_path": "frozen/experiments/v4-beetle-uq-base-s1/preds.npz",
+      "export_sha256": "41a53b1436f5f587350bfff7e0f138ca5752cc05b76890532abdba2d030c69b0",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-base-s2-strict/preds.npz",
+      "source_sha256": "1f797a6f77c4a0744da82f615d6bfd78c572bae1a0043b23de36182144253aee",
+      "export_path": "frozen/experiments/v4-beetle-uq-base-s2-strict/preds.npz",
+      "export_sha256": "7727aeeddd0ce79fc2ffe628a275ac8223c191f4fa1c36a92a6e3646d20d8211",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-base-s2/preds.npz",
+      "source_sha256": "adfeb92c7f8dcae74e79f9d6ffcf996250968dbcd24e8a0fe9c2d5e1f7976d10",
+      "export_path": "frozen/experiments/v4-beetle-uq-base-s2/preds.npz",
+      "export_sha256": "15a873b67eea78a8dd64002d2d9cee42b316d2a2a547a9d7c70a775de327c02e",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-base-s3-strict/preds.npz",
+      "source_sha256": "849042a4a3c257426bd9b64818a01ecbe90f3eea106be7156a8e2c6dcf0eb23e",
+      "export_path": "frozen/experiments/v4-beetle-uq-base-s3-strict/preds.npz",
+      "export_sha256": "f67592bc68d09fd84ccdfeb9197024e98fc32ef2e415a1d2faf9b023919c77a6",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-base-s3/preds.npz",
+      "source_sha256": "a2eb9ec1648255cd000cfd18b88051a0a45b0e937e1f2eb08f4757b7fdec23dd",
+      "export_path": "frozen/experiments/v4-beetle-uq-base-s3/preds.npz",
+      "export_sha256": "c35307cb5c591f9da5fd47ea8cd846fc4ee91556694efc43c59d5f22df5a681e",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-base-s4-strict/preds.npz",
+      "source_sha256": "adaecac1393acf49a8ca07bddb7ce4225795396122ea568cbf70e8b6f01402ba",
+      "export_path": "frozen/experiments/v4-beetle-uq-base-s4-strict/preds.npz",
+      "export_sha256": "7b22bd1f0576a52e03b3af453b2e2d97fcc38660027431542c16b90d805b2a3a",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-base-s4/preds.npz",
+      "source_sha256": "c913907f98d45741a655350e7fed34e7e1902be45c3c7c637226ed0531d693ed",
+      "export_path": "frozen/experiments/v4-beetle-uq-base-s4/preds.npz",
+      "export_sha256": "5ab6687f9e4e27a3bc86f0aec2e3a4dbb05178fe170d3b1cad6f5d49dfc9ac13",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-large-mnli-s0/preds.npz",
+      "source_sha256": "994881c3dda75e49a59d240512dda7e76083a8267fa954ab14af2f1c0946ae89",
+      "export_path": "frozen/experiments/v4-beetle-uq-large-mnli-s0/preds.npz",
+      "export_sha256": "291bdef7e0130e21a2bd94018ecc445a3999dccc6c5fb3429ea4685cc57e0fb5",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-large-mnli-s1/preds.npz",
+      "source_sha256": "3a74ee705476e59f1bd63c127647a1d9fea397dda5408fab6f82530d3b4960f8",
+      "export_path": "frozen/experiments/v4-beetle-uq-large-mnli-s1/preds.npz",
+      "export_sha256": "43ee576d4ac8fc980986c0a5ea24d0ee9390a2d4a48f0f705595b87b753e650b",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-large-mnli-s2/preds.npz",
+      "source_sha256": "f784aacf2e61e1f8a535081c7160c7c8b453d6247bb928c016b92cda08cb5128",
+      "export_path": "frozen/experiments/v4-beetle-uq-large-mnli-s2/preds.npz",
+      "export_sha256": "de298529522238ea40581e259373e22b8e1c927a32b2cc64d29b9ac576408a12",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-large-mnli-s3/preds.npz",
+      "source_sha256": "3fa50626dd04daad096125ef0a9d39eca48cc66034d481d562888a8a8b4868d6",
+      "export_path": "frozen/experiments/v4-beetle-uq-large-mnli-s3/preds.npz",
+      "export_sha256": "4b28769a0cc8b05c92ab37c4af5ad3133d1f7a937eeda58f344c5bd3359f8c42",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-beetle-uq-large-mnli-s4/preds.npz",
+      "source_sha256": "369925811dff61557c2b09e6838a79604400feabe03202024a0b0fe7800cf7e3",
+      "export_path": "frozen/experiments/v4-beetle-uq-large-mnli-s4/preds.npz",
+      "export_sha256": "2de3503b019376eae816c8cf73894e7439455eea6b1508fd32f311935a7e6c1b",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-scientsbank-ud-base-s0-strict/preds.npz",
+      "source_sha256": "16a0e1843232820ecf07e1f643bc3d3c0e3c18080feb66d4ca7095c7b7deedc0",
+      "export_path": "frozen/experiments/v4-scientsbank-ud-base-s0-strict/preds.npz",
+      "export_sha256": "ba024495b2ea3eaa969f37a90771fb23dee98308b3c162962ebf4fdc0ba5d74c",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-scientsbank-ud-base-s0/preds.npz",
+      "source_sha256": "27a73217c5098b7d096130fd5efeab39f638ee3508f74dee2e8940383615517a",
+      "export_path": "frozen/experiments/v4-scientsbank-ud-base-s0/preds.npz",
+      "export_sha256": "07bc0e8f1aa25cd5979f2f18b75873b98220b2dbcf4f45fe38bd077b75cf42d0",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-scientsbank-ud-base-s1-strict/preds.npz",
+      "source_sha256": "74a982a5da3a0a5e306c45ea0c673c81af8fee1a64e25f12b067281b5b746dcd",
+      "export_path": "frozen/experiments/v4-scientsbank-ud-base-s1-strict/preds.npz",
+      "export_sha256": "11b76351214a625e9b1d13809afc5aa19681b839250f4b915e23d58fa0e6a6f3",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-scientsbank-ud-base-s1/preds.npz",
+      "source_sha256": "926a418d82841efc2e330b499a76f27318ab000c1d3dcf50979e400bb4fbe5a5",
+      "export_path": "frozen/experiments/v4-scientsbank-ud-base-s1/preds.npz",
+      "export_sha256": "4c8cee62e875bb74680663d7498b36780830b5f9338bc0bc538fd8139d4baed4",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-scientsbank-ud-base-s2-strict/preds.npz",
+      "source_sha256": "bc2152057ad9d0103a528f93b9e8f0e8d30a61788371367b964e4a70436d9a2b",
+      "export_path": "frozen/experiments/v4-scientsbank-ud-base-s2-strict/preds.npz",
+      "export_sha256": "a7a0895db55fd7def7c176f4ca6ce987a853ab1954ffb53e212a5bc20ca2eac9",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-scientsbank-ud-base-s2/preds.npz",
+      "source_sha256": "28848663c5bdac5c0988eb11f1aa9d65948d84ee5b0ff0eb8c8cde7d66ef1412",
+      "export_path": "frozen/experiments/v4-scientsbank-ud-base-s2/preds.npz",
+      "export_sha256": "e19b6d06a091e77bd311df404d163e967d2a18ad053ee236ae0e85ed86970914",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-scientsbank-uq-base-s0-strict/preds.npz",
+      "source_sha256": "92c76b00af2fee9d2911f9145d3363e6778d6a3b4bd16df3302116755a7f2e0f",
+      "export_path": "frozen/experiments/v4-scientsbank-uq-base-s0-strict/preds.npz",
+      "export_sha256": "3712e5513055f084ad4b28c062ce55350f56a1ce43b4ae035bc92fd0a703f7a8",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-scientsbank-uq-base-s0/preds.npz",
+      "source_sha256": "1184c1956f1134c19d886f57e449d0fe6164bf943493610df6a05c8c370b78e9",
+      "export_path": "frozen/experiments/v4-scientsbank-uq-base-s0/preds.npz",
+      "export_sha256": "a1788e5131b27e091bc0a6b62abade4128718756234666b0a21f46472c068966",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-scientsbank-uq-base-s1-strict/preds.npz",
+      "source_sha256": "40e6f9818853f3c61bc80ca32854895ddee70e51e7e45f0ee6feb9bdb4c4c81e",
+      "export_path": "frozen/experiments/v4-scientsbank-uq-base-s1-strict/preds.npz",
+      "export_sha256": "08a1dd31dfb36202ea0317dee7dd9aad4883d87688c6e8aeaf91e0d9e8453fb5",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-scientsbank-uq-base-s1/preds.npz",
+      "source_sha256": "8b8536f3fd1f2d34985425c31841bbbb1bdaef493dbe7155f50e5f629a311de4",
+      "export_path": "frozen/experiments/v4-scientsbank-uq-base-s1/preds.npz",
+      "export_sha256": "5dd59cca1961019c4271296c8c4a07d1f49450744edffccb3713042522685e3f",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    },
+    {
+      "source_path": "experiments/v4-scientsbank-uq-base-s2-strict/preds.npz",
+      "source_sha256": "bda0e74cb33e07fc9b8c4d91017678d13e4a9076732ce9f47c31ac8328e09e0b",
+      "export_path": "frozen/experiments/v4-scientsbank-uq-base-s2-strict/preds.npz",
+      "export_sha256": "6094fd64ccef77cad3c40c73b9b8155370c5f65accedd5bad011081bcab8a55b",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob",
+        "cal_question"
+      ],
+      "recoded_groups": [
+        "question",
+        "cal_question"
+      ],
+      "dropped": [
+        {
+          "field": "cal_uid",
+          "reason": "string/ID field removed"
+        }
+      ]
+    },
+    {
+      "source_path": "experiments/v4-scientsbank-uq-base-s2/preds.npz",
+      "source_sha256": "5a23a22e1086921c4c1dbd9e1d69477409671946e62142ee64c526f087435ed8",
+      "export_path": "frozen/experiments/v4-scientsbank-uq-base-s2/preds.npz",
+      "export_sha256": "3300f99c91713693a87eb10478d6cab36c84554dd3cd467fcf94b84534b66ae0",
+      "fields": [
+        "y_true",
+        "pred",
+        "prob",
+        "question",
+        "dev_y_true",
+        "dev_pred",
+        "dev_prob"
+      ],
+      "recoded_groups": [
+        "question"
+      ],
+      "dropped": []
+    }
+  ]
+}

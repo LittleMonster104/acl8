@@ -1,0 +1,211 @@
+[
+  {
+    "path": "data/public/asag2024/test.parquet",
+    "bytes": 241577,
+    "sha256": "d36bb4775e8ddf8c57cca77157a1f288f9b43ccf2003bfc6478c1ca0836432dd",
+    "rows": 1899,
+    "columns": [
+      "question",
+      "provided_answer",
+      "reference_answer",
+      "grade",
+      "data_source",
+      "normalized_grade",
+      "weight",
+      "index"
+    ],
+    "source_landing_page": null,
+    "source_status": "Upstream source needs author confirmation",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  },
+  {
+    "path": "data/public/mohler/cleaned_oe.parquet",
+    "bytes": 153016,
+    "sha256": "f2aff37d7a3c6e6a7267afe0ab29ca4ebfbf90285b8eea77b08da9e1217376b0",
+    "rows": 2273,
+    "columns": [
+      "id",
+      "question",
+      "instructor_answer",
+      "student_answer",
+      "score_grader_1",
+      "score_grader_2",
+      "score_avg"
+    ],
+    "source_landing_page": null,
+    "source_status": "Upstream source needs author confirmation",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  },
+  {
+    "path": "data/public/nli/mnli_train.parquet",
+    "bytes": 52224361,
+    "sha256": "49a4a5508b89b8fed2c6e81d2c47d00f4759050a7048c6cc5d95d31122ced3c1",
+    "rows": 392702,
+    "columns": [
+      "premise",
+      "hypothesis",
+      "label",
+      "idx"
+    ],
+    "source_landing_page": "https://huggingface.co/datasets/nyu-mll/glue",
+    "source_status": "Repository inferred from existing loader; exact revision/download recipe not recorded here",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  },
+  {
+    "path": "data/public/nli/mnli_validation_matched.parquet",
+    "bytes": 1214936,
+    "sha256": "7f918c09d9c35446b8e8f06a5672f8ab704e2897fecbf52e2e154141f3d7c421",
+    "rows": 9815,
+    "columns": [
+      "premise",
+      "hypothesis",
+      "label",
+      "idx"
+    ],
+    "source_landing_page": "https://huggingface.co/datasets/nyu-mll/glue",
+    "source_status": "Repository inferred from existing loader; exact revision/download recipe not recorded here",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  },
+  {
+    "path": "data/public/nli/mnli_validation_mismatched.parquet",
+    "bytes": 1251152,
+    "sha256": "04aba92823a954be36fe1b69b61eed334c9eb1009daba0dd79f69d77b87c535c",
+    "rows": 9832,
+    "columns": [
+      "premise",
+      "hypothesis",
+      "label",
+      "idx"
+    ],
+    "source_landing_page": "https://huggingface.co/datasets/nyu-mll/glue",
+    "source_status": "Repository inferred from existing loader; exact revision/download recipe not recorded here",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  },
+  {
+    "path": "data/public/sra/beetle/all_refs.parquet",
+    "bytes": 9531,
+    "sha256": "787e618c0b12606b8f6a86afda443edcec8bdf7784d5cb1cea3ff210b98d4d5d",
+    "rows": 242,
+    "columns": [
+      "id",
+      "question",
+      "reference_answer",
+      "standard"
+    ],
+    "source_landing_page": "https://huggingface.co/datasets/nkazi/Beetle",
+    "source_status": "Repository inferred from existing loader; exact revision/download recipe not recorded here",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  },
+  {
+    "path": "data/public/sra/beetle/test_ua.parquet",
+    "bytes": 21208,
+    "sha256": "e07111512fb0e4f71fd5fa28650f779bd500c18f34a58c70984590a2fabdf0ee",
+    "rows": 439,
+    "columns": [
+      "id",
+      "question",
+      "reference_answer",
+      "student_answer",
+      "label"
+    ],
+    "source_landing_page": "https://huggingface.co/datasets/nkazi/Beetle",
+    "source_status": "Repository inferred from existing loader; exact revision/download recipe not recorded here",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  },
+  {
+    "path": "data/public/sra/beetle/test_uq.parquet",
+    "bytes": 27339,
+    "sha256": "183698a376a1760d425c19d136f96ce276b7118097b55fac093975dc86f61702",
+    "rows": 819,
+    "columns": [
+      "id",
+      "question",
+      "reference_answer",
+      "student_answer",
+      "label"
+    ],
+    "source_landing_page": "https://huggingface.co/datasets/nkazi/Beetle",
+    "source_status": "Repository inferred from existing loader; exact revision/download recipe not recorded here",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  },
+  {
+    "path": "data/public/sra/beetle/train.parquet",
+    "bytes": 120274,
+    "sha256": "710e5fdc5820e686ac94402b497fc735d583a3e94e8d330070807fa5a95a1120",
+    "rows": 3941,
+    "columns": [
+      "id",
+      "question",
+      "reference_answer",
+      "student_answer",
+      "label"
+    ],
+    "source_landing_page": "https://huggingface.co/datasets/nkazi/Beetle",
+    "source_status": "Repository inferred from existing loader; exact revision/download recipe not recorded here",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  },
+  {
+    "path": "data/public/sra/scientsbank/test_ua.parquet",
+    "bytes": 52730,
+    "sha256": "a3d28086020d40f68ba2b1b543b97463518aea41bf0afbc27f03bcbd4abafe42",
+    "rows": 540,
+    "columns": [
+      "id",
+      "question",
+      "reference_answer",
+      "student_answer",
+      "label"
+    ],
+    "source_landing_page": "https://huggingface.co/datasets/nkazi/SciEntsBank",
+    "source_status": "Repository inferred from existing loader; exact revision/download recipe not recorded here",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  },
+  {
+    "path": "data/public/sra/scientsbank/test_ud.parquet",
+    "bytes": 177307,
+    "sha256": "98c68502cf970d6d5f1c597af80294e3d0bc590caa3d421acae53fb28b57a964",
+    "rows": 4562,
+    "columns": [
+      "id",
+      "question",
+      "reference_answer",
+      "student_answer",
+      "label"
+    ],
+    "source_landing_page": "https://huggingface.co/datasets/nkazi/SciEntsBank",
+    "source_status": "Repository inferred from existing loader; exact revision/download recipe not recorded here",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  },
+  {
+    "path": "data/public/sra/scientsbank/test_uq.parquet",
+    "bytes": 35716,
+    "sha256": "0657311e80f0eb61323d1b88ac863605b28ab1aeaf386caf4419a6f48160426a",
+    "rows": 733,
+    "columns": [
+      "id",
+      "question",
+      "reference_answer",
+      "student_answer",
+      "label"
+    ],
+    "source_landing_page": "https://huggingface.co/datasets/nkazi/SciEntsBank",
+    "source_status": "Repository inferred from existing loader; exact revision/download recipe not recorded here",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  },
+  {
+    "path": "data/public/sra/scientsbank/train.parquet",
+    "bytes": 232655,
+    "sha256": "b7c65a6b0e3df49b4f7d38a7223ebaea0e17010608309b66af84322da7cb61a7",
+    "rows": 4969,
+    "columns": [
+      "id",
+      "question",
+      "reference_answer",
+      "student_answer",
+      "label"
+    ],
+    "source_landing_page": "https://huggingface.co/datasets/nkazi/SciEntsBank",
+    "source_status": "Repository inferred from existing loader; exact revision/download recipe not recorded here",
+    "redistribution": "Not included in public folder; verify upstream license and privacy conditions"
+  }
+]

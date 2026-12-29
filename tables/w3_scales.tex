@@ -1,0 +1,21 @@
+\begin{table}[t]
+  \centering
+  \small
+  \begin{tabular}{llrrrrr}
+    \toprule
+    Setting & Scale & macro-F1 & Coverage & $|C|$ & ECE & Singleton \\
+    \midrule
+    beetle/test_ua & roberta-base & 0.6336 & 0.9062 & 1.8515 & 0.1087 & 0.4045 \\
+    beetle/test_ua & Qwen2.5-1.5B-Instruct & 0.2521 & 0.8884 & 3.5467 & 0.5138 & 0.0091 \\
+    beetle/test_ua & Qwen2.5-7B-Instruct & 0.3934 & 0.8929 & 4.0478 & 0.4753 & 0.0068 \\
+    beetle/test_uq & roberta-base & 0.6057 & 0.8869 & 2.1324 & 0.1503 & 0.3206 \\
+    beetle/test_uq & Qwen2.5-1.5B-Instruct & 0.1985 & 0.8962 & 3.569 & 0.5913 & 0.0024 \\
+    beetle/test_uq & Qwen2.5-7B-Instruct & 0.3461 & 0.8974 & 4.2515 & 0.5233 & 0.0073 \\
+    scientsbank/test_uq & roberta-base & 0.3544 & 0.885 & 2.6767 & 0.2575 & 0.13 \\
+    scientsbank/test_uq & Qwen2.5-1.5B-Instruct & 0.1893 & 0.925 & 4.5771 & 0.4817 & 0.0 \\
+    scientsbank/test_uq & Qwen2.5-7B-Instruct & 0.3408 & 0.8881 & 3.8145 & 0.4304 & 0.0136 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Coverage under question-level shift across model scales. LLM systems are zero-shot; RoBERTa is fine-tuned. All systems are calibrated on source-distribution data (see \S\ref{sec:setup}). Near-target coverage of the LLMs comes from near-degenerate prediction sets ($|C|\approx 4$ of 5); see Table~\ref{tab:tradeoff}.}
+  \label{tab:w3scales}
+\end{table}
